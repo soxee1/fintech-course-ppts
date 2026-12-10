@@ -2,17 +2,23 @@
 
 # FinTech Course Presentations
 
-A shared collection of FinTech course presentation slides for browsing, downloading, and discussion.
+A shared collection of FinTech course slides from individual presentations and group projects.
 
-**[Browse slides](./presentations/) · [Upload guide](./CONTRIBUTING.md) · [Course wiki](./docs/Home.md) · [Questions & feedback](https://github.com/soxee1/fintech-course-ppts/issues/new)**
+**[Individual presentations](#presentation-index) · [Group projects](#group-projects) · [Upload guide](./CONTRIBUTING.md) · [Course wiki](./docs/Home.md) · [Questions & feedback](https://github.com/soxee1/fintech-course-ppts/issues/new)**
+
+## Group projects
+
+Submit one set of project slides per group to [`group-projects/`](./group-projects/). Any group member can submit the slides on behalf of the team. An accompanying PDF with the same filename stem is optional.
+
+[Browse group projects](./group-projects/) · [Group project upload instructions](./CONTRIBUTING.md#submission-files)
 
 <a id="presentation-index"></a>
 
-## Presentation index
+## Individual presentation index
 
-Browse the archived presentations below. All files are stored in [`presentations/`](./presentations/).
+Browse the archived individual presentations below. The files are stored in [`presentations/`](./presentations/).
 
-| Date | Topic | Presenter or group | PPT | PDF (optional) |
+| Date | Topic | Presenter | PPT | PDF (optional) |
 | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deep Learning-Based Credit Card Fraud Detection in Federated Learning | [Hayam](https://github.com/motaohayam) | [PPT](./presentations/DeepLearningBasedCreditCardFraudDetection_%E8%8E%AB%E6%A1%83Hayam.pptx) | — |
 | 2026-10-08 | Financial Market Digital Twins | [Jingya Li](https://github.com/LindasitLW) | [PPT](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pptx) | [PDF](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pdf) |
@@ -32,12 +38,8 @@ Dates marked “Not provided” were not specified in the submissions.
 
 ## How to contribute
 
-1. Name your file `Topic_Name-or-Group.pptx`, for example `Digital-RMB_Group1.pptx`. Chinese filenames are also welcome.
-2. Click **Fork**, open `presentations` in your own copy, and choose **Add file → Upload files** to upload your slides and an optional PDF with the same filename stem.
-3. Save your changes, then choose **Contribute → Open pull request**. Include the presentation date, topic, and presenter or group in the description.
-4. Once the maintainer merges your submission, the files will be available to everyone and added to the index above.
+Follow the [step-by-step upload guide](./CONTRIBUTING.md) to submit through your GitHub fork. Upload individual slides to `presentations/` and group project slides to `group-projects/`.
 
-New to GitHub? Follow the [step-by-step upload guide](./CONTRIBUTING.md). Collaborators with write access can upload directly.
 
 ## File and usage guidelines
 
@@ -48,7 +50,8 @@ New to GitHub? Follow the [step-by-step upload guide](./CONTRIBUTING.md). Collab
 ## Repository structure
 
 ```text
-presentations/       Slides and optional PDFs
+presentations/       Individual presentation slides and PDFs
+group-projects/      Group project slides and PDFs
 docs/                Course wiki and maintainer guides
 CONTRIBUTING.md      Upload guide
 README.zh-CN.md      Chinese homepage

@@ -2,17 +2,25 @@
 
 # 金科课汇报资料库
 
-集中收集金融科技课程的汇报 PPT，方便大家查阅、下载和交流。
+集中收集金融科技课程的个人汇报和小组项目 PPT，方便大家查阅、下载和交流。
 
-**[汇报文件](./presentations/README.zh-CN.md) · [上传指南](./CONTRIBUTING.zh-CN.md) · [课程 Wiki](./docs/Home.zh-CN.md) · [提问与反馈](https://github.com/soxee1/fintech-course-ppts/issues/new)**
+**[个人汇报](#presentation-index) · [小组项目](#group-projects) · [上传指南](./CONTRIBUTING.zh-CN.md) · [课程 Wiki](./docs/Home.zh-CN.md) · [提问与反馈](https://github.com/soxee1/fintech-course-ppts/issues/new)**
+
+<a id="group-projects"></a>
+
+## 小组项目
+
+每组由一名组员代表提交一份项目 PPT，上传到 [`group-projects/`](./group-projects/)。可附一份同名 PDF，方便在线预览。
+
+[浏览小组项目](./group-projects/README.zh-CN.md) · [小组项目上传说明](./CONTRIBUTING.zh-CN.md#submission-files)
 
 <a id="presentation-index"></a>
 
-## 汇报索引
+## 个人汇报索引
 
-下方汇报已归档，点击链接即可查看或下载。文件统一存放在 [`presentations/`](./presentations/) 中。
+下方是已归档的个人汇报，点击链接即可查看或下载。文件存放在 [`presentations/`](./presentations/) 中。
 
-| 汇报日期 | 汇报主题 | 汇报人或小组 | PPT | PDF（可选） |
+| 汇报日期 | 汇报主题 | 汇报人 | PPT | PDF（可选） |
 | --- | --- | --- | --- | --- |
 | 2026-10-08 | 联邦学习中的深度学习信用卡欺诈检测 | [莫桃（Hayam）](https://github.com/motaohayam) | [PPT](./presentations/DeepLearningBasedCreditCardFraudDetection_%E8%8E%AB%E6%A1%83Hayam.pptx) | — |
 | 2026-10-08 | 金融市场数字孪生 | [李婧雅](https://github.com/LindasitLW) | [PPT](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pptx) | [PDF](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pdf) |
@@ -32,12 +40,8 @@
 
 ## 如何提交
 
-1. 文件命名为 `汇报主题_姓名或组号.pptx`，例如 `数字人民币_第1组.pptx`。
-2. 点击右上角 **Fork**，在自己的副本中进入 `presentations`，选择 **Add file → Upload files**，上传 PPT 和可选的同名 PDF。
-3. 保存后点击 **Contribute → Open pull request**，在说明中填写汇报日期、主题和姓名或组号。
-4. 维护者合并后，资料即可被大家查看和下载，并补充到上方索引。
+请按[详细上传指南](./CONTRIBUTING.zh-CN.md)通过 GitHub 网页提交。个人汇报上传到 `presentations/`，小组项目上传到 `group-projects/`。
 
-第一次使用 GitHub，可以按[详细上传指南](./CONTRIBUTING.zh-CN.md)操作。已有写入权限的协作者可以直接上传。
 
 ## 文件与使用说明
 
@@ -48,7 +52,8 @@
 ## 目录
 
 ```text
-presentations/          PPT 与可选 PDF
+presentations/          个人汇报 PPT 与 PDF
+group-projects/         小组项目 PPT 与 PDF
 docs/                  课程 Wiki 与维护说明
 CONTRIBUTING.zh-CN.md    中文上传指南
 README.md               英文首页

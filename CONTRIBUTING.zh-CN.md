@@ -2,9 +2,16 @@
 
 # 上传指南
 
-## 准备文件
+<a id="submission-files"></a>
 
-- 文件命名为 `汇报主题_姓名或组号.pptx`，例如 `数字人民币_第1组.pptx`。
+## 选择上传目录并命名
+
+| 提交类型 | 自己的 Fork 中的目录 | 文件名示例 |
+| --- | --- | --- |
+| 个人汇报 | [`presentations/`](./presentations/) | `数字人民币_李同学.pptx` |
+| 小组项目 | [`group-projects/`](./group-projects/) | `数字人民币_第01组.pptx` |
+
+小组项目由一名组员代表提交，文件名请写明项目名称和组号或组名。
 - `.ppt` 格式也可以；建议另存一份同名 PDF，便于在线预览。
 - 网页上传每个文件不能超过 **25 MiB**。大文件请先压缩图片或移除嵌入视频；仍然过大时，请在 Pull Request 或 Issue 中提供下载链接，联系维护者处理。
 - 上传前确认资料适合公开分享。
@@ -13,31 +20,31 @@
 
 只需要浏览器和一个 GitHub 账号，不需要安装 Git。
 
-1. 打开[资料库首页](https://github.com/soxee1/fintech-course-ppts)，点击右上角 **Fork → Create fork**，将仓库复制到自己的账号下。
-2. 在**自己账号下的副本**中进入 `presentations`，点击 **Add file → Upload files**，拖入 PPT 和可选的 PDF。
-3. 点击 **Commit changes**，填写说明，例如 `添加：数字人民币，第1组`，保存上传。
+1. 打开[资料库首页](https://github.com/soxee1/fintech-course-ppts)，点击右上角 **Fork → Create fork**，将仓库复制到自己的账号下。已有 Fork 的同学请先点击 **Sync fork → Update branch**，同步最新内容。
+2. 在**自己账号下的副本**中进入对应目录，点击 **Add file → Upload files**，拖入 PPT 和可选的 PDF。
+3. 点击 **Commit changes**，填写提交说明并保存。
 4. 回到自己的仓库首页，点击 **Contribute → Open pull request**。检查目标仓库为 `soxee1/fintech-course-ppts`，目标分支为 `main`。
-5. 点击 **Create pull request**，填写主题、汇报人或小组、汇报日期和文件路径，提交后等待维护者合并。需要中文填写模板时，可以复制[中文提交模板](./.github/PULL_REQUEST_TEMPLATE.zh-CN.md)中的内容。
-
-已有 Fork 的同学，提交新资料前先点击 **Sync fork → Update branch**，同步最新内容。
+5. 点击 **Create pull request**。个人汇报请填写主题、汇报人、日期和文件路径。小组项目请填写项目名称、组号或组名、成员姓名或 GitHub 用户名，以及文件路径。已知汇报日期也可注明。提交后等待维护者合并。需要中文填写模板时，可以复制[中文提交模板](./.github/PULL_REQUEST_TEMPLATE.zh-CN.md)中的内容。
 
 > PPT 文件通常需要下载后用 PowerPoint、WPS 或 Keynote 打开。进入文件页面，点击 **Download raw file** 下载。PDF 可以直接在 GitHub 预览。
 
 ## 已有写入权限的协作者
 
-在[资料目录](https://github.com/soxee1/fintech-course-ppts/tree/main/presentations)中选择 **Add file → Upload files**。上传后可新建分支并提交 Pull Request，交由维护者统一收录。
+在[个人汇报](./presentations/)或[小组项目](./group-projects/)目录中选择 **Add file → Upload files**。保存时可新建分支，再发起 Pull Request，由维护者统一收录。
 
-## 更新汇报索引
+## 更新个人汇报索引
 
 欢迎在同一个 Pull Request 中更新[中文索引](./README.zh-CN.md#presentation-index)和[英文索引](./README.md#presentation-index)。也可以只上传文件并写清汇报信息，由维护者补充索引。
 
-索引行示例，请替换为真实日期、主题、小组及文件名；没有 PDF 时填 `—`。
+请将示例中的日期、主题、汇报人及文件名替换为实际信息。没有 PDF 时填 `—`。
 
 ```markdown
-| YYYY-MM-DD | 汇报主题 | 第X组 | [PPT](./presentations/主题_第X组.pptx) | [PDF](./presentations/主题_第X组.pdf) |
+| YYYY-MM-DD | 汇报主题 | 李同学 | [PPT](./presentations/主题_李同学.pptx) | [PDF](./presentations/主题_李同学.pdf) |
 ```
 
 路径中的空格请改为下划线，或在链接中写成 `%20`。
+
+小组项目合并后，可直接在 [`group-projects/`](./group-projects/) 中浏览。
 
 ## 更新与求助
 

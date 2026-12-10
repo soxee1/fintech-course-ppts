@@ -2,18 +2,17 @@
 
 # Maintainer Guide
 
-## Add a presentation
+## Review and archive submissions
 
-1. Open **Pull requests** to review the submitted files and presentation details.
+1. Open **Pull requests** and check that individual presentations are in `presentations/` and group projects are in `group-projects/`.
 2. Check that the files can be downloaded, are clearly named, and are suitable for public sharing, then merge the submission.
-3. Update the indexes in `README.md` and `README.zh-CN.md` with the date, topic, presenter or group, and file links. Use `—` when no PDF is available.
-4. After adding the first presentation, remove the placeholder index rows and the empty-directory notices in `presentations/README.md` and `presentations/README.zh-CN.md`.
+3. For individual presentations, update the indexes in `README.md` and `README.zh-CN.md` with the date, topic, presenter, and file links. Use `—` when no PDF is available. Group project files appear in the `group-projects/` directory listing after merge.
 
 ## Common tasks
 
 - **Update files**: Replace the existing file and commit the change instead of adding multiple files named “final”.
 - **Invite collaborators**: Invite users through **Settings → Collaborators**. Other students can contribute through forks and pull requests without an invitation.
-- **Handle large files**: Compress images or remove embedded videos first. If an external download link is necessary, include the link and its expiration date in both indexes.
+- **Handle large files**: Compress images or remove embedded videos first. If an external download link is necessary, record the link and its expiration date in both homepage indexes for individual presentations or both `group-projects/` README files for group projects.
 - **Maintain language versions**: English is the default. Keep each page's Chinese counterpart and the language links at the top in sync when editing navigation or guidance.
 
 ## Message for the course group
@@ -24,7 +23,7 @@ https://github.com/soxee1/fintech-course-ppts
 
 The homepage is in English by default. Use the language link at the top to switch to Chinese.
 
-Please contribute your presentation slides so everyone can browse and download them. Use the filename Topic_Name-or-Group.pptx. An accompanying PDF is welcome for online preview.
+Upload individual presentations to presentations/ using Topic_Name.pptx. For group projects, have one group member upload the slides to group-projects/ using Project-Title_Group01.pptx as a naming example. An accompanying PDF is welcome.
 
 Follow the Upload guide linked on the homepage to submit through your browser. No Git installation is needed. If you need help uploading, contact me in the course group chat.
 ```

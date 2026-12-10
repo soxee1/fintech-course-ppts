@@ -6,17 +6,15 @@ Welcome to the FinTech course presentation repository. This wiki provides links 
 
 ## Quick links
 
-- [Presentation index](../README.md#presentation-index): Browse by topic, presenter, or group.
-- [All slides and PDFs](../presentations/): Browse or download contributed files.
-- [Upload guide](../CONTRIBUTING.md): Submit your presentation through a browser.
+- [Individual presentation index](../README.md#presentation-index) lists slides by topic and presenter.
+- [Individual presentation files](../presentations/) and [group project files](../group-projects/) are available to browse and download.
+- [Upload guide](../CONTRIBUTING.md) covers both submission types.
 - [Questions and feedback](https://github.com/soxee1/fintech-course-ppts/issues): Report errors, broken links, or upload problems.
 - [Maintainer guide](./MAINTAINING.md): Instructions for collecting and updating materials.
 
 ## How submissions are collected
 
-Upload slides → Open a pull request → Maintainer merges it → Update both homepage indexes.
-
-Slides and PDFs are stored in the main repository's `presentations/` directory. The wiki provides guidance and navigation.
+Upload slides and open a pull request for the maintainer to merge. Individual presentations are stored in `presentations/` and listed in both homepage indexes. Group project slides are available in `group-projects/`.
 
 ## Reading and downloading
 
