@@ -31,6 +31,7 @@ Browse the archived individual presentations below. The files are stored in [`pr
 | 2026-10-30 | FCMR: Financial Cross-Modal Multi-Hop Reasoning | [陈凯欣](https://github.com/pulito1016) | [PPT](./presentations/FCMR_Robust_Evaluation_of_Financial_Cross-Modal_Multi-Hop_Reasoning_%E9%99%88%E5%87%AF%E6%AC%A3.pptx) | — |
 | 2026-11-05 | FinAgent: A Multimodal Foundation Agent for Financial Trading | [张云帆](https://github.com/zhangshao04) | [PPT](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pptx) | [PDF](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pdf) |
 | 2026-11-05 | Predictably Unequal? Machine Learning in Credit Markets | [卜夕雨](https://github.com/ahhhhhy) | [PPT](./presentations/AICredit_%E5%8D%9C%E5%A4%95%E9%9B%A8.pptx) | — |
+| 2026-11-19 | TRE: Online Fraud Detection via Test-Time Retrieval-Based Representation Enrichment | [文戈](https://github.com/Xana3x) | [PPT](./presentations/%E6%94%AF%E4%BB%98%E6%AC%BA%E8%AF%88%E6%A3%80%E6%B5%8B_TRE_%E6%96%87%E6%88%88.pptx) | [PDF](./presentations/%E6%94%AF%E4%BB%98%E6%AC%BA%E8%AF%88%E6%A3%80%E6%B5%8B_TRE_%E6%96%87%E6%88%88.pdf) |
 | Not provided | VideoConviction: Human Conviction and Stock Recommendations | [Yufan Deng](https://github.com/drip-0) | [PPT](./presentations/VideoConviction_%E9%82%93%E7%BE%BD%E5%87%A1.pptx) | — |
 | Not provided | FinO1 | [ShengFan Dong](https://github.com/systemSpiderm) | [PPT](./presentations/FinO1_%E8%91%A3%E8%83%9C%E5%87%A1.pptx) | — |
 
