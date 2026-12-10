@@ -29,6 +29,7 @@
 | 2026-10-15 | x402 支付的安全风险 | [Ayman Asaad](https://github.com/AymanAsaad27) | — | [PDF](./presentations/X402-Payments-Ayman-Asaad.pdf) |
 | 2026-10-15 | KTD-Fin：从认知到行动的交易智能体评测 | [董子禛](https://github.com/tommydzz) | [PPT](./presentations/KTD-Fin_%E8%91%A3%E5%AD%90%E7%A6%9B.pptx) | — |
 | 2026-10-15 | TiMi：理性驱动的量化交易智能体 | [王怡飞](https://github.com/alden199) | [PPT](./presentations/TiMi_%E7%8E%8B%E6%80%A1%E9%A3%9E.pptx) | — |
+| 2026-10-15 | 数字金融的兴起：普惠金融还是债务陷阱？ | [贺治达](https://github.com/xsddys) | [PPT](./presentations/DigitalFinance_Inclusion_or_Debt_Trap_%E8%B4%BA%E6%B2%BB%E8%BE%BE.pptx) | — |
 | 2026-10-22 | FinBERT：金融文本分析 | [程超凡](https://github.com/rrricemaker) | [PPT](./presentations/FinBERT%E9%87%91%E8%9E%8D%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90_%E7%A8%8B%E8%B6%85%E5%87%A1.pptx) | — |
 | 2026-10-30 | FCMR：金融跨模态多跳推理 | [陈凯欣](https://github.com/pulito1016) | [PPT](./presentations/FCMR_Robust_Evaluation_of_Financial_Cross-Modal_Multi-Hop_Reasoning_%E9%99%88%E5%87%AF%E6%AC%A3.pptx) | — |
 | 2026-11-05 | FinAgent：面向金融交易的多模态智能体 | [张云帆](https://github.com/zhangshao04) | [PPT](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pptx) | [PDF](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pdf) |
