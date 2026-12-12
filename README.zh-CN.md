@@ -25,6 +25,7 @@
 | 2026-10-08 | 联邦学习中的深度学习信用卡欺诈检测 | [莫桃（Hayam）](https://github.com/motaohayam) | [PPT](./presentations/DeepLearningBasedCreditCardFraudDetection_%E8%8E%AB%E6%A1%83Hayam.pptx) | — |
 | 2026-10-08 | 金融市场数字孪生 | [李婧雅](https://github.com/LindasitLW) | [PPT](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pptx) | [PDF](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pdf) |
 | 2026-10-08 | Fin-RATE：大模型能否可靠分析财务报告？ | [顾希晨](https://github.com/sixzon) | [PPT](./presentations/Fin-RATE_%E9%A1%BE%E5%B8%8C%E6%99%A8.pptx) | — |
+| 2026-10-08 | FinTeam：面向综合金融场景的多智能体协同系统 | [苏会斌](https://github.com/suhuibin) | [PPT](./presentations/FinTeam_%E8%8B%8F%E4%BC%9A%E6%96%8C.pptx) | — |
 | 2026-10-15 | 抵押贷款中的技术 | [王意飞](https://github.com/fsxf) | [PPT](./presentations/Technology%20in%20Mortgage%20Lending_%E7%8E%8B%E6%84%8F%E9%A3%9E.pptx) | — |
 | 2026-10-15 | x402 支付的安全风险 | [Ayman Asaad](https://github.com/AymanAsaad27) | — | [PDF](./presentations/X402-Payments-Ayman-Asaad.pdf) |
 | 2026-10-15 | KTD-Fin：从认知到行动的交易智能体评测 | [董子禛](https://github.com/tommydzz) | [PPT](./presentations/KTD-Fin_%E8%91%A3%E5%AD%90%E7%A6%9B.pptx) | — |
