@@ -23,6 +23,7 @@ Browse the archived individual presentations below. The files are stored in [`pr
 | 2026-10-08 | Deep Learning-Based Credit Card Fraud Detection in Federated Learning | [Hayam](https://github.com/motaohayam) | [PPT](./presentations/DeepLearningBasedCreditCardFraudDetection_%E8%8E%AB%E6%A1%83Hayam.pptx) | — |
 | 2026-10-08 | Financial Market Digital Twins | [Jingya Li](https://github.com/LindasitLW) | [PPT](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pptx) | [PDF](./presentations/Multi-Agent%20Market_%E6%9D%8E%E5%A9%A7%E9%9B%85.pdf) |
 | 2026-10-08 | Fin-RATE: Can LLMs Reliably Analyze Financial Reports? | [Xichen Gu](https://github.com/sixzon) | [PPT](./presentations/Fin-RATE_%E9%A1%BE%E5%B8%8C%E6%99%A8.pptx) | — |
+| 2026-10-08 | FinTeam: A Multi-Agent Collaborative Intelligence System for Comprehensive Financial Scenarios | [苏会斌](https://github.com/suhuibin) | [PPT](./presentations/FinTeam_%E8%8B%8F%E4%BC%9A%E6%96%8C.pptx) | — |
 | 2026-10-15 | Technology in Mortgage Lending | [王意飞](https://github.com/fsxf) | [PPT](./presentations/Technology%20in%20Mortgage%20Lending_%E7%8E%8B%E6%84%8F%E9%A3%9E.pptx) | — |
 | 2026-10-15 | x402 Payments: Security Risks | [Ayman Asaad](https://github.com/AymanAsaad27) | — | [PDF](./presentations/X402-Payments-Ayman-Asaad.pdf) |
 | 2026-10-15 | KTD-Fin: From Knowing to Doing | [董子禛](https://github.com/tommydzz) | [PPT](./presentations/KTD-Fin_%E8%91%A3%E5%AD%90%E7%A6%9B.pptx) | — |
