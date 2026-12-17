@@ -6,17 +6,15 @@
 
 ## 常用入口
 
-- [汇报索引](../README.zh-CN.md#presentation-index)：按主题、汇报人或小组查找资料。
-- [汇报文件](../presentations/README.zh-CN.md)：查看资料说明并进入文件目录。
-- [上传指南](../CONTRIBUTING.zh-CN.md)：使用浏览器提交汇报。
+- [个人汇报索引](../README.zh-CN.md#presentation-index) 可按主题和汇报人查找资料。
+- [个人汇报文件](../presentations/README.zh-CN.md)和[小组项目文件](../group-projects/README.zh-CN.md)均可浏览和下载。
+- [上传指南](../CONTRIBUTING.zh-CN.md)提供两类资料的网页提交步骤。
 - [问题与反馈](https://github.com/soxee1/fintech-course-ppts/issues)：反馈资料错误、失效链接或上传问题。
 - [维护说明](./维护说明.md)：收录和更新资料的方法。
 
 ## 资料如何收录
 
-同学提交 PPT → 发起 Pull Request → 维护者合并 → 更新中英文首页索引。
-
-PPT 与 PDF 统一存放在主仓库的 `presentations/` 目录，Wiki 提供说明与导航。
+同学上传 PPT 并发起 Pull Request，由维护者合并。个人汇报存放在 `presentations/`，并收录到中英文首页索引。小组项目可在 `group-projects/` 中查阅。
 
 ## 如何阅读
 
