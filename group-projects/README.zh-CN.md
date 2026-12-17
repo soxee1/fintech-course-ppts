@@ -14,7 +14,7 @@
 | 第5组 | FinER：金融推理评测与结构化可靠性改进 | [PPT](./FinER_Group%205.pptx) | [报告](https://github.com/tiankanghui/FinER/blob/main/paper/main.pdf) | [GitHub](https://github.com/tiankanghui/FinER) |
 | 第7组 | GS-DCR：面向投资组合尾部风险的联合情景生成与在线校准 | [PPT](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pptx) | [论文](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pdf) | [GitHub](https://github.com/sixzon/GS-DCR) |
 | 第9组 | FinTrust | [PPT](./FinTrust_%E7%AC%AC9%E7%BB%84.pptx) | — | — |
-| 第12组 | 早盘异常波动与大模型闭卷新闻评分 | [PPT](./Abnormal_Morning_Volatility_and_Closed-Book_LLM_News_Scoring_Group12.pptx) | [PDF](./Abnormal_Morning_Volatility_and_Closed-Book_LLM_News_Scoring_Group12.pdf) | — |
+| 第12组 | 早盘异常波动与大模型闭卷新闻评分 | [PPT](./Abnormal_Morning_Volatility_and_Closed-Book_LLM_News_Scoring_Group12.pptx) | [Slides PDF](./Abnormal_Morning_Volatility_and_Closed-Book_LLM_News_Scoring_Group12.pdf) · [Report](./Abnormal_Morning_Volatility_and_Closed-Book_LLM_News_Scoring_Group12_Paper.pdf) | — |
 | 第13组 | FreeGAD：金融异常检测改进 | [PPT](./FreeGAD-%E7%AC%AC13%E7%BB%84.pptx) | [PDF](./FreeGAD-%E7%AC%AC13%E7%BB%84.pdf) | — |
 | 第16组 | TrustCredit | [PPT](./TrustCredit_%E7%AC%AC16%E7%BB%84.pptx) | — | — |
 | 第17组 | FinQA：一次额外检索能否修复财报问答？ | [PPT](./FinQA_%E7%AC%AC17%E7%BB%84.pptx) | [PDF](./FinQA_%E7%AC%AC17%E7%BB%84.pdf) | — |
