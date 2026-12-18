@@ -11,6 +11,7 @@ Browse the slides and any PDFs or GitHub repositories shared by each group.
 | Group | Project | Slides | PDF | GitHub repository |
 | --- | --- | --- | --- | --- |
 | Group 01 | FinReader: An Agent for Reading and Auditing Financial Statements | [PPT](./FinReader_Group01.pptx) | — | — |
+| Group 03 | FinWorld: Empirical Stress Tests for Financial Agent Simulators | [PPT](./FinWorld_Group03.pptx) · [Demo](./FinWorld_Group03_Demo.mp4) | [Paper](./FinWorld_Group03.pdf) | — |
 | Group 05 | FinER: Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement | [PPT](./FinER_Group%205.pptx) | [Report](https://github.com/tiankanghui/FinER/blob/main/paper/main.pdf) | [GitHub](https://github.com/tiankanghui/FinER) |
 | Group 07 | GS-DCR: Joint Scenario Generation and Online Calibration for Portfolio Tail Risk | [PPT](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pptx) | [Paper](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pdf) | [GitHub](https://github.com/sixzon/GS-DCR) |
 | Group 09 | FinTrust | [PPT](./FinTrust_%E7%AC%AC9%E7%BB%84.pptx) | — | — |
