@@ -10,7 +10,7 @@
 
 | 小组 | 项目名称 | PPT | PDF | GitHub 仓库 |
 | --- | --- | --- | --- | --- |
-| 第1组 | FinReader：阅读与审计财务报表的智能体 | [PPT](./FinReader_Group01.pptx) | — | — |
+| 第1组 | FinReader：阅读与审计财务报表的智能体 | [PPT](./FinReader_Group01.pptx) | [论文](./FinReader-Deterministic-First-Extraction-and-Auditable-Agent-Verification-for-Financial-Statements_Group01.pdf) | [GitHub](https://github.com/Schurfroggy/fintech-agent) |
 | 第5组 | FinER：金融推理评测与结构化可靠性改进 | [PPT](./FinER_Group%205.pptx) | [报告](https://github.com/tiankanghui/FinER/blob/main/paper/main.pdf) | [GitHub](https://github.com/tiankanghui/FinER) |
 | 第7组 | GS-DCR：面向投资组合尾部风险的联合情景生成与在线校准 | [PPT](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pptx) | [论文](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pdf) | [GitHub](https://github.com/sixzon/GS-DCR) |
 | 第9组 | FinTrust | [PPT](./FinTrust_%E7%AC%AC9%E7%BB%84.pptx) | — | — |

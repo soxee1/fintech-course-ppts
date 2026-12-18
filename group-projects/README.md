@@ -10,7 +10,7 @@ Browse the slides and any PDFs or GitHub repositories shared by each group.
 
 | Group | Project | Slides | PDF | GitHub repository |
 | --- | --- | --- | --- | --- |
-| Group 01 | FinReader: An Agent for Reading and Auditing Financial Statements | [PPT](./FinReader_Group01.pptx) | — | — |
+| Group 01 | FinReader: An Agent for Reading and Auditing Financial Statements | [PPT](./FinReader_Group01.pptx) | [Paper](./FinReader-Deterministic-First-Extraction-and-Auditable-Agent-Verification-for-Financial-Statements_Group01.pdf) | [GitHub](https://github.com/Schurfroggy/fintech-agent) |
 | Group 05 | FinER: Financial Reasoning Evaluation and Reliability Improvement through Structured Refinement | [PPT](./FinER_Group%205.pptx) | [Report](https://github.com/tiankanghui/FinER/blob/main/paper/main.pdf) | [GitHub](https://github.com/tiankanghui/FinER) |
 | Group 07 | GS-DCR: Joint Scenario Generation and Online Calibration for Portfolio Tail Risk | [PPT](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pptx) | [Paper](./GS-DCR-Joint-Scenario-Generation-and-Online-Calibration-for-Portfolio-Tail-Risk_Group07.pdf) | [GitHub](https://github.com/sixzon/GS-DCR) |
 | Group 09 | FinTrust | [PPT](./FinTrust_%E7%AC%AC9%E7%BB%84.pptx) | — | — |
