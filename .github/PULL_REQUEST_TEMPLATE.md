@@ -8,6 +8,7 @@
 - Group members (names or GitHub usernames, for group projects):
 - Presentation date (if known):
 - File path or download link:
+- Project GitHub URL (optional, for group projects):
 
 ## Submission checklist
 

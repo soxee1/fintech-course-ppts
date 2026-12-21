@@ -12,6 +12,7 @@
 | Group project | [`group-projects/`](./group-projects/) | `Digital-RMB_Group01.pptx` |
 
 For a group project, have one member submit on behalf of the team. Include the project title and group number or name in the filename. Chinese filenames are welcome.
+
 - `.ppt` files are also accepted. An optional PDF with the same filename stem makes online preview easier.
 - Browser uploads are limited to **25 MiB per file**. Compress images or remove embedded videos first. If the file is still too large, provide a download link in a pull request or issue for the maintainer to handle.
 - Confirm that your materials are suitable for public sharing before uploading.
@@ -24,9 +25,17 @@ You only need a browser and a GitHub account. Installing Git is not required.
 2. In **your own fork**, open the folder for your submission, choose **Add file → Upload files**, and drag in your slides and optional PDF.
 3. Click **Commit changes**, enter a description, and save your upload.
 4. Return to your fork's homepage and choose **Contribute → Open pull request**. Check that the base repository is `soxee1/fintech-course-ppts` and the base branch is `main`.
-5. Click **Create pull request**. For an individual presentation, include the topic, presenter, date, and file path. For a group project, include the project title, group number or name, members' names or GitHub usernames, and file path. Add the presentation date if known, then submit for the maintainer to merge.
+5. Click **Create pull request**. For an individual presentation, include the topic, presenter, date, and file path. For a group project, include the project title, group number or name, members' names or GitHub usernames, and file path. Add the presentation date if known and include your [project GitHub URL](#project-repository) if you want to share it. Then submit for the maintainer to merge.
 
 > Slides generally need to be downloaded and opened in PowerPoint, WPS, or Keynote. Open the file page and click **Download raw file**. PDFs can be previewed directly on GitHub.
+
+<a id="project-repository"></a>
+
+## Share your project's GitHub repository
+
+You can keep source code, documentation, demos, and supporting files in your own GitHub repository. Paste the URL into the optional **Project GitHub URL** field in your pull request. Use a repository or project folder link that classmates can open.
+
+If your submission is already open, edit its description to add the URL. The maintainer will list the link next to your slides in the [group project index](./group-projects/README.md#project-index).
 
 ## Collaborators with write access
 
@@ -43,8 +52,6 @@ Replace the date, topic, presenter, and filenames in the example with your detai
 ```
 
 Replace spaces in paths with underscores, or encode them as `%20` in links.
-
-Group project slides can be browsed in [`group-projects/`](./group-projects/) after the submission is merged.
 
 ## Updates and help
 
