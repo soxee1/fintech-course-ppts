@@ -31,6 +31,7 @@
 | 2026-10-08 | ProFinAgent：面向专业级金融智能体的基准、工具与结构化推理 | [张紫佩](https://github.com/NebulaEmmaZh) | [PPT](./presentations/ProFinAgent_%E5%BC%A0%E7%B4%AB%E4%BD%A9.pptx) | — |
 | 2026-10-08 | Invisible Primes：基于替代数据的金融科技贷款 | [范祥超](https://github.com/ccclemenfff) | [PPT](./presentations/Invisible-Primes_%E8%8C%83%E7%A5%A5%E8%B6%85.pptx) | — |
 | 2026-10-08 | 金融科技与银行超额贷款 | [吕妍彦](https://github.com/EchoooCyber) | [PPT](./presentations/FinTech%26ExcessBankLoans_%E5%90%95%E5%A6%8D%E5%BD%A6_1008session2_3-compressed.pptx) | [PDF](./presentations/FinTech%26ExcessBankLoans_%E5%90%95%E5%A6%8D%E5%BD%A6_1008session2_3.pdf) |
+| 2026-10-08 | FinBERT2：面向中文金融场景、与大模型互补的专用模型 | [王以撒](https://github.com/Isaaaaaaaaaaaaaa) | [PPT](./presentations/FinBERT2_%E7%8E%8B%E4%BB%A5%E6%92%92.pptx) | — |
 | 2026-10-15 | 抵押贷款中的技术 | [王意飞](https://github.com/fsxf) | [PPT](./presentations/Technology%20in%20Mortgage%20Lending_%E7%8E%8B%E6%84%8F%E9%A3%9E.pptx) | — |
 | 2026-10-15 | x402 支付的安全风险 | [Ayman Asaad](https://github.com/AymanAsaad27) | — | [PDF](./presentations/X402-Payments-Ayman-Asaad.pdf) |
 | 2026-10-15 | KTD-Fin：从认知到行动的交易智能体评测 | [董子禛](https://github.com/tommydzz) | [PPT](./presentations/KTD-Fin_%E8%91%A3%E5%AD%90%E7%A6%9B.pptx) | — |
