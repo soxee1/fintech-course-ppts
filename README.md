@@ -29,6 +29,7 @@ Browse the archived individual presentations below. The files are stored in [`pr
 | 2026-10-08 | ProFinAgent: Towards Professional-Grade Financial Agents | [张紫佩](https://github.com/NebulaEmmaZh) | [PPT](./presentations/ProFinAgent_%E5%BC%A0%E7%B4%AB%E4%BD%A9.pptx) | — |
 | 2026-10-08 | Invisible Primes: Fintech Lending with Alternative Data | [范祥超](https://github.com/ccclemenfff) | [PPT](./presentations/Invisible-Primes_%E8%8C%83%E7%A5%A5%E8%B6%85.pptx) | — |
 | 2026-10-08 | FinTech & Excess Bank Loans | [Yanyan Lyu](https://github.com/EchoooCyber) | [PPT](./presentations/FinTech%26ExcessBankLoans_%E5%90%95%E5%A6%8D%E5%BD%A6_1008session2_3-compressed.pptx) | [PDF](./presentations/FinTech%26ExcessBankLoans_%E5%90%95%E5%A6%8D%E5%BD%A6_1008session2_3.pdf) |
+| 2026-10-08 | FinBERT2: A Chinese-Finance Specialist Built to Complement LLMs | [王以撒](https://github.com/Isaaaaaaaaaaaaaa) | [PPT](./presentations/FinBERT2_%E7%8E%8B%E4%BB%A5%E6%92%92.pptx) | — |
 | 2026-10-15 | Technology in Mortgage Lending | [王意飞](https://github.com/fsxf) | [PPT](./presentations/Technology%20in%20Mortgage%20Lending_%E7%8E%8B%E6%84%8F%E9%A3%9E.pptx) | — |
 | 2026-10-15 | x402 Payments: Security Risks | [Ayman Asaad](https://github.com/AymanAsaad27) | — | [PDF](./presentations/X402-Payments-Ayman-Asaad.pdf) |
 | 2026-10-15 | KTD-Fin: From Knowing to Doing | [董子禛](https://github.com/tommydzz) | [PPT](./presentations/KTD-Fin_%E8%91%A3%E5%AD%90%E7%A6%9B.pptx) | — |
