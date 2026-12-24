@@ -49,6 +49,7 @@
 | 2026-11-19 | FinCon：由 AI 智能体组成的投资团队 | [邓奇翔](https://github.com/coderdeng721) | [PPT](./presentations/FinCon_%E9%82%93%E5%A5%87%E7%BF%94.pptx) | — |
 | 2026-11-19 | BacktestBench：面向自动化量化策略回测的大语言模型基准评测 | [张怡阳](https://github.com/Wanderlusteria) | [PPT](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pptx) | [PDF](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pdf) |
 | 2026-11-19 | 美国银行 AI 与小微企业贷款 | [柯溢濠](https://github.com/didiaodedidiao) | [PPT](./presentations/AI-SME-Lending_%E6%9F%AF%E6%BA%A2%E6%BF%A0.pptx) | [PDF](./presentations/AI-SME-Lending_%E6%9F%AF%E6%BA%A2%E6%BF%A0.pdf) |
+| 待补充 | FinAgent：面向金融交易的多模态智能体 | [古凌风](https://github.com/Glf2004) | [PPT](./presentations/FinAgent_%E5%8F%A4%E5%87%8C%E9%A3%8E.pptx) | — |
 | 待补充 | VideoConviction 论文汇报 | [邓羽凡](https://github.com/drip-0) | [PPT](./presentations/VideoConviction_%E9%82%93%E7%BE%BD%E5%87%A1.pptx) | — |
 | 待补充 | FinO1 论文汇报 | [董胜凡](https://github.com/systemSpiderm) | [PPT](./presentations/FinO1_%E8%91%A3%E8%83%9C%E5%87%A1.pptx) | — |
 | 待补充 | CCFD | [杨骞](https://github.com/twllif) | [PPT](./presentations/CCFD_%E6%9D%A8%E9%AA%9E.pptx) | — |

@@ -47,6 +47,7 @@ Browse the archived individual presentations below. The files are stored in [`pr
 | 2026-11-19 | FinCon: An AI Investment Team | [邓奇翔](https://github.com/coderdeng721) | [PPT](./presentations/FinCon_%E9%82%93%E5%A5%87%E7%BF%94.pptx) | — |
 | 2026-11-19 | BacktestBench: A Benchmark for LLM-based Quantitative Strategy Backtesting | [张怡阳](https://github.com/Wanderlusteria) | [PPT](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pptx) | [PDF](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pdf) |
 | 2026-11-19 | U.S. Banks' Artificial Intelligence and Small Business Lending | [柯溢濠](https://github.com/didiaodedidiao) | [PPT](./presentations/AI-SME-Lending_%E6%9F%AF%E6%BA%A2%E6%BF%A0.pptx) | [PDF](./presentations/AI-SME-Lending_%E6%9F%AF%E6%BA%A2%E6%BF%A0.pdf) |
+| Not provided | FinAgent: A Multimodal Foundation Agent for Financial Trading | [古凌风](https://github.com/Glf2004) | [PPT](./presentations/FinAgent_%E5%8F%A4%E5%87%8C%E9%A3%8E.pptx) | — |
 | Not provided | VideoConviction: Human Conviction and Stock Recommendations | [Yufan Deng](https://github.com/drip-0) | [PPT](./presentations/VideoConviction_%E9%82%93%E7%BE%BD%E5%87%A1.pptx) | — |
 | Not provided | FinO1 | [ShengFan Dong](https://github.com/systemSpiderm) | [PPT](./presentations/FinO1_%E8%91%A3%E8%83%9C%E5%87%A1.pptx) | — |
 | Not provided | CCFD | [杨骞](https://github.com/twllif) | [PPT](./presentations/CCFD_%E6%9D%A8%E9%AA%9E.pptx) | — |
