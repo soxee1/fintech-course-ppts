@@ -1,0 +1,7 @@
+Would you trust a chatbot with your savings? Today I will discuss AI Financial Advice, a working paper by Choukhmane and his coauthors about personal financial advice as a fintech service. It asks two questions: Is AI advice useful? And do different users receive different recommendations?
+
+The authors survey one thousand American adults and collect their financial prompts. They use matched prompts to ask GPT-5.2 for advice across simulated household lives. Another model turns the advice into numbers for comparison with life cycle theory. Overall, AI recommends diversified stocks and larger savings buffers. These are simulations, not decades of real observations.
+
+However, recommendations depend on both the prompt and the user's stated gender. With the same gender label, women's prompts produce a recommended diversified stock share about one percentage point lower than men's. Adding a female label to identical prompts lowers it by another half percentage point. Randomized labels isolate the model's response to stated gender. These are differences in recommendations, not investment returns.
+
+My takeaway is that AI could make financial guidance more accessible, but careful design matters. Platforms should ask clear questions and test whether irrelevant labels affect advice. The paper also finds weak portfolio rebalancing and imperfect adjustment after income shocks. Results depend on simulation assumptions and the models tested. We still need evidence about what real users follow and earn.
