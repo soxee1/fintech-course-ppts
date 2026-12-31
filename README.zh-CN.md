@@ -31,6 +31,7 @@
 | 2026-10-08 | ProFinAgent：面向专业级金融智能体的基准、工具与结构化推理 | [张紫佩](https://github.com/NebulaEmmaZh) | [PPT](./presentations/ProFinAgent_%E5%BC%A0%E7%B4%AB%E4%BD%A9.pptx) | — |
 | 2026-10-08 | Invisible Primes：基于替代数据的金融科技贷款 | [范祥超](https://github.com/ccclemenfff) | [PPT](./presentations/Invisible-Primes_%E8%8C%83%E7%A5%A5%E8%B6%85.pptx) | — |
 | 2026-10-08 | 金融科技与银行超额贷款 | [吕妍彦](https://github.com/EchoooCyber) | [PPT](./presentations/FinTech%26ExcessBankLoans_%E5%90%95%E5%A6%8D%E5%BD%A6_1008session2_3-compressed.pptx) | [PDF](./presentations/FinTech%26ExcessBankLoans_%E5%90%95%E5%A6%8D%E5%BD%A6_1008session2_3.pdf) |
+| 2026-10-08 | MMLongBench-Doc：含图表的长文档理解能力评测 | [李金正](https://github.com/DoctorPepper030) | [PPT](./presentations/MMLongBench-Doc_%E6%9D%8E%E9%87%91%E6%AD%A3.pptx) | [PDF](./presentations/MMLongBench-Doc_%E6%9D%8E%E9%87%91%E6%AD%A3.pdf) |
 | 2026-10-08 | FinBERT2：面向中文金融场景、与大模型互补的专用模型 | [王以撒](https://github.com/Isaaaaaaaaaaaaaa) | [PPT](./presentations/FinBERT2_%E7%8E%8B%E4%BB%A5%E6%92%92.pptx) | — |
 | 2026-10-08 | FinSight：面向真实场景的金融深度研究 | [张晋豪](https://github.com/hoooly-z) | [PPT](./presentations/FinSight_%E5%BC%A0%E6%99%8B%E8%B1%AA.pptx) | — |
 | 2026-10-08 | FinMaster：大语言模型全流程财务管理评测 | [田康辉](https://github.com/tiankanghui) | [PPT](./presentations/FinMaster_%E7%94%B0%E5%BA%B7%E8%BE%89.pptx) | — |
